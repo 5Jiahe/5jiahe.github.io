@@ -4,8 +4,8 @@ main:
     authors: <strong>Jiahe Wu</strong>, Zhong Ji, Yaodong Wang, Yanwei Pang, Jungong Han
     conference_short: TCSVT
     conference: IEEE Transactions on Circuits and Systems for Video Technology, 2025
-    # pdf: https://openreview.net/pdf?id=tJGX7tpGO8
-    # code:  https://github.com/5Jiahe/CPGR
+    pdf: https://5jiahe.github.io
+    code: https://github.com/5Jiahe/CPGR
     image: ./assets/img/CPGR.jpg
     
   - title: "Progressive Semantic Reconstruction Network for Weakly Supervised Referring Expression Grounding"
