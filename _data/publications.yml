@@ -16,7 +16,7 @@ main:
     code: https://github.com/5Jiahe/RGBX-R1
     image: ./assets/img/RGBX_R1.jpg
 
-   - title: "OP-CL: On-Policy Guided Continual Post-training for Multimodal Large Language Models"
+  - title: "OP-CL: On-Policy Guided Continual Post-training for Multimodal Large Language Models"
     authors: Xingyue Guo, <strong>Jiahe Wu</strong>, Xuhui Sui, Haoze Zhu, Yu Zhao, et al.
     conference_short: ACM MM
     conference: Proceedings of the 34th ACM International Conference on Multimedia, 2026
