@@ -11,7 +11,7 @@ main:
   - title: "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding"
     authors: <strong>Jiahe Wu</strong>, Bing Cao, Dongdong Li, Pengfei Zhu
     conference_short: AAAI
-    conference: Proceedings of the AAAI Conference on Artificial Intelligence, 2027
+    conference: AAAI Conference on Artificial Intelligence, 2027
     pdf: https://5jiahe.github.io
     code: https://github.com/5Jiahe/RGBX-R1
     image: ./assets/img/RGBX_R1.png
@@ -19,7 +19,7 @@ main:
   - title: "OP-CL: On-Policy Guided Continual Post-training for Multimodal Large Language Models"
     authors: Xingyue Guo, <strong>Jiahe Wu</strong>, Xuhui Sui, Haoze Zhu, et al.
     conference_short: ACM MM
-    conference: Proceedings of the 34th ACM International Conference on Multimedia, 2026
+    conference: ACM International Conference on Multimedia, 2026
     pdf: https://5jiahe.github.io
     code: https://5jiahe.github.io
     image: ./assets/img/OP_CL.png
