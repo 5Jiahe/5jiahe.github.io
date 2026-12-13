@@ -8,12 +8,10 @@ Jiahe Wu (武嘉和) received his B.E. degree from Hefei University of Technolog
   
 ## Research Interests
 
-- **Multi-modal Learning**
-- **Video Understanding** 
-- **Visual Grounding** 
-  
-## News
-- **[2025-04]** Coming later!
+- **UAV Intelligence**
+- **Scene Understanding** 
+- **Visual Reasoning** 
+
 
 {% include_relative _includes/publications.md %}
 
