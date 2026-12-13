@@ -1,12 +1,12 @@
 main:
     
   - title: "Drone-PUR: From Visual Clue Discovery to Understanding and Reasoning in UAV Scenes"
-    authors: <strong>Jiahe Wu</strong>, Bing Cao, Xingyue Guo, Ruipu Zhao, Beiming Yu, et al.
+    authors: <strong>Jiahe Wu</strong>, Bing Cao, Xingyue Guo, Ruipu Zhao, et al.
     conference_short: arxiv
-    conference: arxiv, 2026
+    conference: arXiv:2610.40801
     pdf: https://5jiahe.github.io
     code: https://drone-pur.github.io/
-    image: ./assets/img/DRONE_PUR.jpg
+    image: ./assets/img/DRONE_PUR.png
     
   - title: "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding"
     authors: <strong>Jiahe Wu</strong>, Bing Cao, Dongdong Li, Pengfei Zhu
@@ -14,15 +14,15 @@ main:
     conference: Proceedings of the AAAI Conference on Artificial Intelligence, 2027
     pdf: https://5jiahe.github.io
     code: https://github.com/5Jiahe/RGBX-R1
-    image: ./assets/img/RGBX_R1.jpg
+    image: ./assets/img/RGBX_R1.png
 
   - title: "OP-CL: On-Policy Guided Continual Post-training for Multimodal Large Language Models"
-    authors: Xingyue Guo, <strong>Jiahe Wu</strong>, Xuhui Sui, Haoze Zhu, Yu Zhao, et al.
+    authors: Xingyue Guo, <strong>Jiahe Wu</strong>, Xuhui Sui, Haoze Zhu, et al.
     conference_short: ACM MM
     conference: Proceedings of the 34th ACM International Conference on Multimedia, 2026
     pdf: https://5jiahe.github.io
     code: https://5jiahe.github.io
-    image: ./assets/img/OP_CL.jpg
+    image: ./assets/img/OP_CL.png
 
   - title: "Cyclic Pseudo-Label Generation and Refinement for Weakly Supervised Referring Expression Grounding"
     authors: <strong>Jiahe Wu</strong>, Zhong Ji, Yaodong Wang, Yanwei Pang, Jungong Han
