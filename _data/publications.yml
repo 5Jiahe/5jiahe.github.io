@@ -2,7 +2,7 @@ main:
     
   - title: "Drone-PUR: From Visual Clue Discovery to Understanding and Reasoning in UAV Scenes"
     authors: <strong>Jiahe Wu</strong>, Bing Cao, Xingyue Guo, Ruipu Zhao, et al.
-    conference_short: arxiv
+    conference_short: ArXiv
     conference: arXiv:2610.40801
     pdf: https://5jiahe.github.io
     code: https://drone-pur.github.io/
