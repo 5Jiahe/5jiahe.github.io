@@ -8,7 +8,7 @@ Jiahe Wu (武嘉和) received his B.E. degree from Hefei University of Technolog
   
 ## Research Interests
 
-- **UAV Intelligence**
+- **UAV Vision**
 - **Scene Understanding** 
 - **Visual Reasoning** 
 
